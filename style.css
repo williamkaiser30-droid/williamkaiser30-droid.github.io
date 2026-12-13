@@ -1,11 +1,30 @@
 .content {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 2rem;
 }
 
+.content .text {
+  flex: 1;
+}
+
 .content img {
+  flex: 0 0 40%;
   width: 40%;
+  max-width: 500px;
   height: auto;
   object-fit: cover;
+}
+
+@media (max-width: 700px) {
+  .content {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .content img {
+    flex-basis: auto;
+    width: 100%;
+  }
 }
