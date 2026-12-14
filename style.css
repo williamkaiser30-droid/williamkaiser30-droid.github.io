@@ -7,13 +7,13 @@
 
 .content .text {
   grid-column: 1;
+  font-size: 2rem;
 }
 
 .content img {
   grid-column: 2;
   justify-self: start;
   width: 100%;
-  max-width: 500px;
   height: auto;
   object-fit: cover;
 }
